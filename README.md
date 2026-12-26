@@ -17,7 +17,7 @@
 
 ###
 
-<p align="left">🎓 Estudante de Engenharia de Software - 6º semestre na PUCRS<br>💻 Desenvolvedor Full Stack apaixonado por criar soluções completas.<br>🚀 Explorando GSAP, Three.js e interações avançadas de frontend.</p>
+<p align="left">🎓 Estudante de Engenharia de Software - 7º semestre na PUCRS<br>💻 Desenvolvedor Full Stack apaixonado por criar soluções completas.<br>🚀 Explorando GSAP, Three.js e interações avançadas de frontend.</p>
 
 ###
 
