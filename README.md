@@ -9,7 +9,7 @@
 
 ###
 
-<p align="left">Sou estudante de Engenharia de Software na PUCRS (6º semestre) e tenho uma paixão genuína por tecnologia e desenvolvimento Full Stack. Adoro resolver problemas complexos e transformá-los em código elegante e funcional, sempre conectando backend e frontend de forma coesa.</p>
+<p align="left">Sou estudante de Engenharia de Software na PUCRS (7º semestre) e tenho uma paixão genuína por tecnologia e desenvolvimento Full Stack. Adoro resolver problemas complexos e transformá-los em código elegante e funcional, sempre conectando backend e frontend de forma coesa.</p>
 
 ###
 
